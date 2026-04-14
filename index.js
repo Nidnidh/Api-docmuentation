@@ -3,10 +3,10 @@ const bookRoutes = require( './routes/book.js');
 const app = express();
 
 
-// middleware
+
 app.use(express.json())
 
-//difine all our routes
+
 app.use('/', bookRoutes)
 
 
